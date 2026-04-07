@@ -1,0 +1,34 @@
+.bg1{
+  text-align:center;
+  border:5px red solid;
+  background-image:linear-gradient(to right,red,blue)
+}
+h1{
+  color:#2563EB;
+  font-family:'Roboto';
+}
+.box{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+}
+.e{
+  text-align:center;
+}
+p{
+  color:red;
+}
+label{
+  color:forestgreen;
+  font-size:30px;
+  font-family:sans-serif;
+}
+button{
+  height:50px;
+  width:100px;
+  background-color:chartreuse;
+}
+input{
+  width:200px;
+  height:20px
+}
